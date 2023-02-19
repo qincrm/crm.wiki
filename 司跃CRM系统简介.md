@@ -1,9 +1,4 @@
-# <img src="https://github.com/qincrm/crm/raw/main/resources/logo.png" height="30px"/> 司跃CRM [![Code Climate][codeclimate-img-url]][codeclimate-url]
-
-[codeclimate-img-url]: https://codeclimate.com/github/qincrm/crm.svg
-[codeclimate-url]: https://codeclimate.com/github/qincrm/crm
-
-### 一、CRM系统服务介绍
+### 一、司跃CRM系统服务介绍
 
 1、提供适合各行业的CRM系统，支持个性字段定制
 
